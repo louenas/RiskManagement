@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0"
+    xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+    xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata"
+    xmlns:sap="http://www.sap.com/Protocols/SAPData">
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="S_EPM_WF_PO_WRAPPER_SRV" Alias="S_EPM_WF_PO_WRAPPER_SRV"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="Aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="Capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="Measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="Validation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='Core.V1',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Core.V1" Alias="Core"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='Measures.V1',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="CQP"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='vocabularies.Common.v1',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='vocabularies.Communication.v1',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="vCard"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='vocabularies.UI.v1',Version='0001',SAP__Origin='')/$value"
+        xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:DataServices m:DataServiceVersion="2.0">
+        <Schema Namespace="S_EPM_WF_PO_WRAPPER_SRV" xml:lang="en" sap:schema-version="1"
+            xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+            <EntityType Name="S_Epm_Wf_BpType" sap:label="CDS view for Business Partner in annotation based task UI" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="BusinessPartner"/>
+                </Key>
+                <Property Name="BusinessPartner" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:text="CompanyName" sap:label="Business Partner ID" sap:quickinfo="EPM: Business Partner ID" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="BusinessPartnerRole" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Bus. Part. Role" sap:quickinfo="EPM: Business Partner Role"/>
+                <Property Name="Currency" Type="Edm.String" MaxLength="5" sap:label="Currency Code" sap:quickinfo="EPM: Currency Code" sap:semantics="currency-code"/>
+                <Property Name="CompanyName" Type="Edm.String" MaxLength="80" sap:label="Company" sap:quickinfo="EPM: Company Name"/>
+                <Property Name="LegalForm" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Legal Form" sap:quickinfo="EPM: Legal Form of Business Partner"/>
+                <Property Name="CityName" Type="Edm.String" MaxLength="40" sap:label="City" sap:quickinfo="EPM: City"/>
+                <Property Name="PostalCode" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Postal Code" sap:quickinfo="EPM: Postal Code"/>
+                <Property Name="StreetName" Type="Edm.String" MaxLength="60" sap:label="Street" sap:quickinfo="EPM: Street"/>
+                <Property Name="HouseNumber" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Building" sap:quickinfo="EPM: Building"/>
+                <Property Name="Country" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:text="Country_Text" sap:label="Country" sap:quickinfo="EPM: Country Code"/>
+                <Property Name="Country_Text" Type="Edm.String" MaxLength="50" sap:label="Country/Region Name" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="EmailAddress" Type="Edm.String" MaxLength="255" sap:label="Email" sap:quickinfo="EPM: E-Mail Address" sap:semantics="email"/>
+                <Property Name="FaxNumber" Type="Edm.String" MaxLength="30" sap:label="Fax" sap:quickinfo="EPM: Fax Number" sap:semantics="tel"/>
+                <Property Name="PhoneNumber" Type="Edm.String" MaxLength="30" sap:label="Phone" sap:quickinfo="EPM: Phone Number" sap:semantics="tel"/>
+                <Property Name="URL" Type="Edm.String" sap:label="URI" sap:quickinfo="EPM: Web Address"/>
+            </EntityType>
+            <EntityType Name="S_Epm_Wf_PoType" sap:label="CDS view for Purchase Order in annotation based task UI" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="PurchaseOrder"/>
+                </Key>
+                <Property Name="PurchaseOrder" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Purchase Order ID" sap:quickinfo="EPM: Purchase Order Number" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="Title" Type="Edm.String" MaxLength="31"/>
+                <Property Name="Supplier" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Supplier" sap:quickinfo="EPM: Supplier ID"/>
+                <Property Name="TransactionCurrency" Type="Edm.String" MaxLength="5" sap:label="Currency Code" sap:quickinfo="EPM: Currency Code" sap:semantics="currency-code"/>
+                <Property Name="GrossAmountInTransacCurrency" Type="Edm.Decimal" Precision="16" Scale="3" sap:unit="TransactionCurrency" sap:label="Gross Amount" sap:quickinfo="EPM: Total Gross Amount"/>
+                <Property Name="CompanyName" Type="Edm.String" MaxLength="80" sap:label="Company" sap:quickinfo="EPM: Company Name"/>
+                <Property Name="DataPoint01" Type="Edm.Decimal" Precision="16" Scale="3" sap:unit="TransactionCurrency" sap:label="Net Amount" sap:quickinfo="EPM: Total Net Amount"/>
+                <Property Name="TaxAmountInTransactionCurrency" Type="Edm.Decimal" Precision="16" Scale="3" sap:unit="TransactionCurrency" sap:label="Tax Amount" sap:quickinfo="EPM: Total Tax Amount"/>
+                <Property Name="PurchaseOrderLifeCycleStatus" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Lifecycle Status" sap:quickinfo="EPM: Purchase Order Lifecycle Status"/>
+                <Property Name="PurchaseOrderApprovalStatus" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Approval Status" sap:quickinfo="EPM: Purchase Order Approval Status"/>
+                <Property Name="PurchaseOrderConfStatus" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Confirmation Status" sap:quickinfo="EPM: Purchase Order Confirmation Status"/>
+                <Property Name="PurchaseOrderOrderingStatus" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Ordering Status" sap:quickinfo="EPM: Purchase Order Ordering Status"/>
+                <Property Name="PurchaseOrderInvoicingStatus" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Invoicing Status" sap:quickinfo="EPM: Purchase Order Invoicing Status"/>
+                <Property Name="PurchaseOrderOverallStatus" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:text="PurchaseOrderOverallStatus_Text" sap:label="Overall Status" sap:quickinfo="EPM: Purchase Order Overall Status"/>
+                <Property Name="PurchaseOrderOverallStatus_Text" Type="Edm.String" MaxLength="60" sap:label="Short Description" sap:quickinfo="Short Text for Fixed Values" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="CreationDateTime" Type="Edm.DateTimeOffset" Precision="7" sap:label="Created At" sap:quickinfo="EPM: Created At" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="LastChangedDateTime" Type="Edm.DateTimeOffset" Precision="7" sap:label="Changed At" sap:quickinfo="EPM: Changed At" sap:creatable="false" sap:updatable="false"/>
+                <NavigationProperty Name="to_BusinessPartner" Relationship="S_EPM_WF_PO_WRAPPER_SRV.assoc_AAEAB2EE0BE544E8F81D5B1B3272B105" FromRole="FromRole_assoc_AAEAB2EE0BE544E8F81D5B1B3272B105" ToRole="ToRole_assoc_AAEAB2EE0BE544E8F81D5B1B3272B105"/>
+                <NavigationProperty Name="to_PoItem" Relationship="S_EPM_WF_PO_WRAPPER_SRV.assoc_C15C6A28F751EA608ABDCFE53A080D74" FromRole="FromRole_assoc_C15C6A28F751EA608ABDCFE53A080D74" ToRole="ToRole_assoc_C15C6A28F751EA608ABDCFE53A080D74"/>
+            </EntityType>
+            <EntityType Name="S_Epm_Wf_Po_ItemType" sap:label="CDS view for Purchase Order Item in annotation based task UI" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="PurchaseOrder"/>
+                    <PropertyRef Name="PurchaseOrderItem"/>
+                </Key>
+                <Property Name="PurchaseOrder" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Purchase Order ID" sap:quickinfo="EPM: Purchase Order Number" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="PurchaseOrderItem" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Item Position" sap:quickinfo="EPM: Purchase Order Item Position"/>
+                <Property Name="Product" Type="Edm.String" MaxLength="10" sap:label="Product ID" sap:quickinfo="EPM: Product ID"/>
+                <Property Name="TransactionCurrency" Type="Edm.String" MaxLength="5" sap:label="Currency Code" sap:quickinfo="EPM: Currency Code" sap:semantics="currency-code"/>
+                <Property Name="GrossAmountInTransacCurrency" Type="Edm.Decimal" Precision="16" Scale="3" sap:unit="TransactionCurrency" sap:label="Gross Amount" sap:quickinfo="EPM: Total Gross Amount"/>
+                <Property Name="NetAmountInTransactionCurrency" Type="Edm.Decimal" Precision="16" Scale="3" sap:unit="TransactionCurrency" sap:label="Net Amount" sap:quickinfo="EPM: Total Net Amount"/>
+                <Property Name="TaxAmountInTransactionCurrency" Type="Edm.Decimal" Precision="16" Scale="3" sap:unit="TransactionCurrency" sap:label="Tax Amount" sap:quickinfo="EPM: Total Tax Amount"/>
+                <Property Name="DeliveryDateTime" Type="Edm.DateTimeOffset" Precision="7" sap:label="Delivery Date" sap:quickinfo="EPM: Schedule Line Delivery Date"/>
+                <Property Name="Quantity" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="QuantityUnit" sap:label="Quantity" sap:quickinfo="EPM: Quantity"/>
+                <Property Name="QuantityUnit" Type="Edm.String" MaxLength="3" sap:text="QuantityUnit_Text" sap:label="Unit of Measure" sap:quickinfo="EPM: Quantity Unit" sap:semantics="unit-of-measure"/>
+                <Property Name="QuantityUnit_Text" Type="Edm.String" MaxLength="10" sap:label="Meas. Unit Text" sap:quickinfo="Unit of Measurement Text (Maximum 10 Characters)" sap:creatable="false" sap:updatable="false"/>
+                <NavigationProperty Name="to_LineItemProduct" Relationship="S_EPM_WF_PO_WRAPPER_SRV.assoc_8AD62E2037266616D4CC85BDB12673E8" FromRole="FromRole_assoc_8AD62E2037266616D4CC85BDB12673E8" ToRole="ToRole_assoc_8AD62E2037266616D4CC85BDB12673E8"/>
+            </EntityType>
+            <EntityType Name="S_Epm_Wf_Po_PrdType" sap:label="CDS view for Product in annotation based task UI" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Product"/>
+                </Key>
+                <Property Name="Product" Type="Edm.String" Nullable="false" MaxLength="10" sap:text="Product_Text" sap:label="Product ID" sap:quickinfo="EPM: Product ID"/>
+                <Property Name="Product_Text" Type="Edm.String" MaxLength="255" sap:label="Name" sap:quickinfo="EPM: Product Name" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="ProductType" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="Type Code" sap:quickinfo="EPM: Product Type Code"/>
+                <Property Name="ProductCategory" Type="Edm.String" MaxLength="40" sap:label="Category" sap:quickinfo="EPM: Product Category"/>
+                <Property Name="CreationDateTime" Type="Edm.DateTimeOffset" Precision="7" sap:label="Created At" sap:quickinfo="EPM: Created At" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="LastChangedDateTime" Type="Edm.DateTimeOffset" Precision="7" sap:label="Changed At" sap:quickinfo="EPM: Changed At" sap:creatable="false" sap:updatable="false"/>
+                <Property Name="Price" Type="Edm.Decimal" Precision="16" Scale="3" sap:unit="Currency" sap:label="Price" sap:quickinfo="EPM: Product Unit Price"/>
+                <Property Name="Currency" Type="Edm.String" MaxLength="5" sap:label="Currency Code" sap:quickinfo="EPM: Currency Code" sap:semantics="currency-code"/>
+                <Property Name="Height" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="DimensionUnit" sap:label="Height" sap:quickinfo="EPM: Height"/>
+                <Property Name="Width" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="DimensionUnit" sap:label="Width" sap:quickinfo="EPM: Width"/>
+                <Property Name="Depth" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="DimensionUnit" sap:label="Depth" sap:quickinfo="EPM: Depth"/>
+                <Property Name="DimensionUnit" Type="Edm.String" MaxLength="3" sap:label="Dimension Unit" sap:quickinfo="EPM: Dimension Unit" sap:semantics="unit-of-measure"/>
+                <Property Name="ProductPictureURL" Type="Edm.String" MaxLength="255" sap:label="Image" sap:quickinfo="EPM: URI of Product Image"/>
+                <Property Name="ProductValueAddedTax" Type="Edm.Byte" sap:label="Tax Tariff Code" sap:quickinfo="EPM: Product Tax Tariff Code"/>
+                <Property Name="Supplier" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Supplier" sap:quickinfo="EPM: Supplier ID"/>
+                <Property Name="ProductBaseUnit" Type="Edm.String" MaxLength="3" sap:label="Unit of Measure" sap:quickinfo="EPM: Quantity Unit" sap:semantics="unit-of-measure"/>
+                <Property Name="Weight" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="WeightUnit" sap:label="Weight" sap:quickinfo="EPM: Weight Measure"/>
+                <Property Name="WeightUnit" Type="Edm.String" MaxLength="3" sap:label="Unit of Measure" sap:quickinfo="EPM: Weight Unit" sap:semantics="unit-of-measure"/>
+            </EntityType>
+            <Association Name="assoc_C15C6A28F751EA608ABDCFE53A080D74" sap:content-version="1">
+                <End Type="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_PoType" Multiplicity="1" Role="FromRole_assoc_C15C6A28F751EA608ABDCFE53A080D74"/>
+                <End Type="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_Po_ItemType" Multiplicity="*" Role="ToRole_assoc_C15C6A28F751EA608ABDCFE53A080D74"/>
+            </Association>
+            <Association Name="assoc_AAEAB2EE0BE544E8F81D5B1B3272B105" sap:content-version="1">
+                <End Type="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_PoType" Multiplicity="1" Role="FromRole_assoc_AAEAB2EE0BE544E8F81D5B1B3272B105"/>
+                <End Type="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_BpType" Multiplicity="0..1" Role="ToRole_assoc_AAEAB2EE0BE544E8F81D5B1B3272B105"/>
+            </Association>
+            <Association Name="assoc_8AD62E2037266616D4CC85BDB12673E8" sap:content-version="1">
+                <End Type="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_Po_ItemType" Multiplicity="1" Role="FromRole_assoc_8AD62E2037266616D4CC85BDB12673E8"/>
+                <End Type="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_Po_PrdType" Multiplicity="0..1" Role="ToRole_assoc_8AD62E2037266616D4CC85BDB12673E8"/>
+            </Association>
+            <EntityContainer Name="S_EPM_WF_PO_WRAPPER_SRV_Entities" m:IsDefaultEntityContainer="true" sap:message-scope-supported="true" sap:supported-formats="atom json xlsx">
+                <EntitySet Name="S_Epm_Wf_Bp" EntityType="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_BpType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="S_Epm_Wf_Po" EntityType="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_PoType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="S_Epm_Wf_Po_Item" EntityType="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_Po_ItemType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <EntitySet Name="S_Epm_Wf_Po_Prd" EntityType="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_Po_PrdType" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"/>
+                <AssociationSet Name="assoc_8AD62E2037266616D4CC85BDB12673E8" Association="S_EPM_WF_PO_WRAPPER_SRV.assoc_8AD62E2037266616D4CC85BDB12673E8" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="S_Epm_Wf_Po_Item" Role="FromRole_assoc_8AD62E2037266616D4CC85BDB12673E8"/>
+                    <End EntitySet="S_Epm_Wf_Po_Prd" Role="ToRole_assoc_8AD62E2037266616D4CC85BDB12673E8"/>
+                </AssociationSet>
+                <AssociationSet Name="assoc_AAEAB2EE0BE544E8F81D5B1B3272B105" Association="S_EPM_WF_PO_WRAPPER_SRV.assoc_AAEAB2EE0BE544E8F81D5B1B3272B105" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="S_Epm_Wf_Po" Role="FromRole_assoc_AAEAB2EE0BE544E8F81D5B1B3272B105"/>
+                    <End EntitySet="S_Epm_Wf_Bp" Role="ToRole_assoc_AAEAB2EE0BE544E8F81D5B1B3272B105"/>
+                </AssociationSet>
+                <AssociationSet Name="assoc_C15C6A28F751EA608ABDCFE53A080D74" Association="S_EPM_WF_PO_WRAPPER_SRV.assoc_C15C6A28F751EA608ABDCFE53A080D74" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="S_Epm_Wf_Po" Role="FromRole_assoc_C15C6A28F751EA608ABDCFE53A080D74"/>
+                    <End EntitySet="S_Epm_Wf_Po_Item" Role="ToRole_assoc_C15C6A28F751EA608ABDCFE53A080D74"/>
+                </AssociationSet>
+            </EntityContainer>
+            <Annotation Term="Core.SchemaVersion" String="1.0.0"
+                xmlns="http://docs.oasis-open.org/odata/ns/edm"/>
+                <Annotations Target="S_EPM_WF_PO_WRAPPER_SRV.S_EPM_WF_PO_WRAPPER_SRV_Entities"
+                    xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                    <Annotation Term="Common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                </Annotations>
+                <Annotations Target="S_EPM_WF_PO_WRAPPER_SRV.S_EPM_WF_PO_WRAPPER_SRV_Entities/S_Epm_Wf_Bp"
+                    xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                    <Annotation Term="Capabilities.FilterRestrictions">
+                        <Record>
+                            <PropertyValue Property="FilterExpressionRestrictions">
+                                <Collection>
+                                    <Record>
+                                        <PropertyValue Property="Property" PropertyPath="URL"/>
+                                        <PropertyValue Property="AllowedExpressions" String="SearchExpression"/>
+                                    </Record>
+                                </Collection>
+                            </PropertyValue>
+                        </Record>
+                    </Annotation>
+                    <Annotation Term="Capabilities.SortRestrictions">
+                        <Record>
+                            <PropertyValue Property="NonSortableProperties">
+                                <Collection>
+                                    <PropertyPath>URL</PropertyPath>
+                                </Collection>
+                            </PropertyValue>
+                        </Record>
+                    </Annotation>
+                </Annotations>
+                <Annotations Target="S_EPM_WF_PO_WRAPPER_SRV.S_EPM_WF_PO_WRAPPER_SRV_Entities/S_Epm_Wf_Po"
+                    xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                    <Annotation Term="Capabilities.NavigationRestrictions">
+                        <Record>
+                            <PropertyValue Property="RestrictedProperties">
+                                <Collection>
+                                    <Record>
+                                        <PropertyValue Property="NavigationProperty" NavigationPropertyPath="to_BusinessPartner"/>
+                                        <PropertyValue Property="InsertRestrictions">
+                                            <Record>
+                                                <PropertyValue Property="Insertable" Bool="false"/>
+                                            </Record>
+                                        </PropertyValue>
+                                    </Record>
+                                    <Record>
+                                        <PropertyValue Property="NavigationProperty" NavigationPropertyPath="to_PoItem"/>
+                                        <PropertyValue Property="InsertRestrictions">
+                                            <Record>
+                                                <PropertyValue Property="Insertable" Bool="false"/>
+                                            </Record>
+                                        </PropertyValue>
+                                    </Record>
+                                </Collection>
+                            </PropertyValue>
+                        </Record>
+                    </Annotation>
+                </Annotations>
+                <Annotations Target="S_EPM_WF_PO_WRAPPER_SRV.S_EPM_WF_PO_WRAPPER_SRV_Entities/S_Epm_Wf_Po_Item"
+                    xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                    <Annotation Term="Capabilities.NavigationRestrictions">
+                        <Record>
+                            <PropertyValue Property="RestrictedProperties">
+                                <Collection>
+                                    <Record>
+                                        <PropertyValue Property="NavigationProperty" NavigationPropertyPath="to_LineItemProduct"/>
+                                        <PropertyValue Property="InsertRestrictions">
+                                            <Record>
+                                                <PropertyValue Property="Insertable" Bool="false"/>
+                                            </Record>
+                                        </PropertyValue>
+                                    </Record>
+                                </Collection>
+                            </PropertyValue>
+                        </Record>
+                    </Annotation>
+                </Annotations>
+                <Annotations Target="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_PoType"
+                    xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                    <Annotation Term="UI.Facets">
+                        <Collection>
+                            <Record Type="UI.CollectionFacet">
+                                <PropertyValue Property="Label" String="General Information"/>
+                                <PropertyValue Property="ID" String="GeneralInformation"/>
+                                <PropertyValue Property="Facets">
+                                    <Collection>
+                                        <Record Type="UI.ReferenceFacet">
+                                            <PropertyValue Property="Label" String="Basic Data"/>
+                                            <PropertyValue Property="Target" AnnotationPath="@UI.Identification"/>
+                                        </Record>
+                                    </Collection>
+                                </PropertyValue>
+                                <Annotation Term="UI.IsSummary"/>
+                            </Record>
+                            <Record Type="UI.ReferenceFacet">
+                                <PropertyValue Property="Label" String="Business Partner"/>
+                                <PropertyValue Property="Target" AnnotationPath="to_BusinessPartner/@UI.Identification"/>
+                            </Record>
+                            <Record Type="UI.ReferenceFacet">
+                                <PropertyValue Property="Label" String="Items"/>
+                                <PropertyValue Property="Target" AnnotationPath="to_PoItem/@UI.LineItem"/>
+                            </Record>
+                        </Collection>
+                    </Annotation>
+                </Annotations>
+                <Annotations Target="S_EPM_WF_PO_WRAPPER_SRV.S_Epm_Wf_Po_ItemType"
+                    xmlns="http://docs.oasis-open.org/odata/ns/edm">
+                    <Annotation Term="UI.Facets">
+                        <Collection>
+                            <Record Type="UI.CollectionFacet">
+                                <PropertyValue Property="Label" String="General Information"/>
+                                <PropertyValue Property="ID" String="GeneralInformation"/>
+                                <PropertyValue Property="Facets">
+                                    <Collection>
+                                        <Record Type="UI.ReferenceFacet">
+                                            <PropertyValue Property="Label" String="Basic Data"/>
+                                            <PropertyValue Property="Target" AnnotationPath="@UI.Identification"/>
+                                        </Record>
+                                    </Collection>
+                                </PropertyValue>
+                                <Annotation Term="UI.IsSummary"/>
+                            </Record>
+                            <Record Type="UI.ReferenceFacet">
+                                <PropertyValue Property="Label" String="Product"/>
+                                <PropertyValue Property="Target" AnnotationPath="to_LineItemProduct/@UI.Identification"/>
+                            </Record>
+                        </Collection>
+                    </Annotation>
+                </Annotations>
+                <atom:link rel="self" href="/sap/opu/odata/sap/S_EPM_WF_PO_WRAPPER_SRV/$metadata"
+                    xmlns:atom="http://www.w3.org/2005/Atom"/>
+                    <atom:link rel="latest-version" href="/sap/opu/odata/sap/S_EPM_WF_PO_WRAPPER_SRV/$metadata"
+                        xmlns:atom="http://www.w3.org/2005/Atom"/>
+                    </Schema>
+                </edmx:DataServices>
+            </edmx:Edmx>

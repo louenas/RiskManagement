@@ -1,0 +1,2 @@
+destinations='[{"name":"C01","url":"https://C01.dest","proxyHost":"http://127.0.0.1","proxyPort":"8887","authentication":"BasicAuthentication","username":"###","password":"XXX"}]'
+cds_requires='{"ZS_EPM_WF_PO_WRAPPER_SRV":{"impl":"@sap/cds/srv/remote-service.js","external":true,"kind":"odata-v2","model":"srv/external/ZS_EPM_WF_PO_WRAPPER_SRV","csrf":true,"csrfInBatch":true,"credentials":{"destination":"C01","path":"/sap/opu/odata/sap/S_EPM_WF_PO_WRAPPER_SRV","username":"###","password":"XXX"}}}'

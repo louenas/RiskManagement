@@ -1,0 +1,4 @@
+BusinessPartner;BusinessPartnerRole;Currency;CompanyName;LegalForm;CityName;PostalCode;StreetName;HouseNumber;Country;Country_Text;EmailAddress;FaxNumber;PhoneNumber;URL
+3270;1;EUR;Expo Tech;;Frankfurt;60311;Ziegelgasse;2;DE;;;;;
+2803;1;EUR;Inlansdkunde;;Mannheim;65165;S1;15;DE;;;;;
+3510;1;EUR;Nue Tech inc;;Walldorf;69190;Hintere Grabenstrasse ;17;DE;;;;;
